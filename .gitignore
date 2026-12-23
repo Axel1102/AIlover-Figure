@@ -1,0 +1,9 @@
+data/
+figures_compact/
+*.jsonl
+*.json
+*.zip
+*.png
+*.svg
+.venv/
+__pycache__/
